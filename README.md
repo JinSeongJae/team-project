@@ -16,3 +16,9 @@
 - 마케팅 - DFIRST
 - 데이터 수집 - Monid: Free social API
 - 팟캐스트 탐색 - Knowmad
+
+
+진성재
+1. 어려운 대화 리허설
+2. 고객 리뷰 분석기
+3. 
