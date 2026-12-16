@@ -1,4 +1,4 @@
-# team-project
+# 광고판독기
 
 ## 팀명
 - PIA – "Product In AI"
