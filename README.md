@@ -3,6 +3,8 @@
 ## 팀명
 - PIA – "Product In AI"
 
+irm https://claude.ai/install.ps1 | iex
+
 ## 프로젝트 개요
 
 서비스 이름
